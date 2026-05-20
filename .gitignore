@@ -1,0 +1,27 @@
+# Java compilation artifacts
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Maven / Gradle build directories
+/target/
+/build/
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
